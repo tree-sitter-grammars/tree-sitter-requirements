@@ -9,8 +9,8 @@
         "requirements.txt",
         "pip"
       ],
-      "injection-regex": "^requirements$",
-      "highlights": "queries/highlights.scm"
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^requirements$"
     }
   ],
   "metadata": {
@@ -26,5 +26,15 @@
     "links": {
       "repository": "https://github.com/tree-sitter-grammars/tree-sitter-requirements"
     }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
   }
 }
