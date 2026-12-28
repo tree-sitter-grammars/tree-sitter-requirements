@@ -1,6 +1,7 @@
 LANGUAGE_NAME := tree-sitter-requirements
 HOMEPAGE_URL := https://github.com/tree-sitter-grammars/tree-sitter-requirements
 VERSION := 0.6.1
+DESCRIPTION := pip requirements grammar for tree-sitter
 
 # repository
 SRC_DIR := src
